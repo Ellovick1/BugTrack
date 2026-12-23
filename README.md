@@ -11,8 +11,8 @@ BugTrack is a standalone React dashboard for recording and managing software bug
 | Reviewer GitHub username | `` |
 | Deadline and time zone | `` |
 | Submission method | `` |
-| Private repository | `[PRIVATE_REPOSITORY_URL]` |
-| Tested commit SHA | `[TESTED_COMMIT_SHA]` |
+| Private repository | `https://github.com/Ellovick1/BugTrack` |
+| Tested commit SHA | `e31de373f160648725eb730ce544bedc522a59c0` |
 
 ## Run the app
 
