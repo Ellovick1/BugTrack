@@ -1,0 +1,10 @@
+[
+  {"id":"BUG-001","title":"Login button unresponsive","description":"Clicking Sign in on the demo login screen does not respond.","severity":"High","status":"Open","createdAt":"2026-12-01T09:00:00Z"},
+  {"id":"BUG-002","title":"Incorrect dashboard total","description":"The overview total differs from the number of visible sample records.","severity":"Medium","status":"In progress","createdAt":"2026-12-02T09:00:00Z"},
+  {"id":"BUG-003","title":"Navigation overflow","description":"The menu extends past the viewport on a narrow display.","severity":"Low","status":"Resolved","createdAt":"2026-12-03T09:00:00Z"},
+  {"id":"BUG-004","title":"Form validation missing","description":"A required field can be submitted empty in the demo form.","severity":"High","status":"Open","createdAt":"2026-12-04T09:00:00Z"},
+  {"id":"BUG-005","title":"Profile image placeholder missing","description":"A missing avatar leaves an empty area instead of a fallback.","severity":"Low","status":"Open","createdAt":"2026-12-05T09:00:00Z"},
+  {"id":"BUG-006","title":"Login error message unclear","description":"The demo sign-in error does not explain how to retry.","severity":"Medium","status":"Resolved","createdAt":"2026-12-06T09:00:00Z"},
+  {"id":"BUG-007","title":"Duplicate notification","description":"One demo action creates two identical notifications.","severity":"Medium","status":"Open","createdAt":"2026-12-07T09:00:00Z"},
+  {"id":"BUG-008","title":"Save action loses changes","description":"Edits in the demo settings screen disappear after saving.","severity":"High","status":"In progress","createdAt":"2026-12-08T09:00:00Z"}
+]
