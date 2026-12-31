@@ -77,11 +77,11 @@ export default function BugDialog({ action, onClose, onSave, onDelete }) {
             <p id="delete-copy">Delete <strong>{bug.title}</strong>? This action is permanent.</p>
           ) : (
             <>
-              <label htmlFor="bug-title">Title <span>1–100 characters</span></label>
+              <label htmlFor="bug-title">Title <span>{draft.title.length}/100 characters</span></label>
               <input id="bug-title" ref={firstControl} name="title" value={draft.title}
                 onChange={change} required {...errorProps('title')} />
               {fieldError('title')}
-              <label htmlFor="bug-description">Description <span>1–500 characters</span></label>
+              <label htmlFor="bug-description">Description <span>{draft.description.length}/500 characters</span></label>
               <textarea id="bug-description" name="description" value={draft.description}
                 onChange={change} rows={4} required {...errorProps('description')} />
               {fieldError('description')}
