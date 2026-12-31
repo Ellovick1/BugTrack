@@ -121,10 +121,11 @@ export default function App() {
       <main id="main" tabIndex={-1}>
         <div className="workspace">
           <header className="page-header">
-            <div><h1>Bug overview</h1><p>Track and manage reported issues.</p></div>
+            <div><p className="eyebrow">Workspace</p><h1>Bug overview</h1><p>Track, manage, and resolve bugs efficiently.</p></div>
             <button ref={reportButton} type="button" className="primary-button report-button"
+              aria-label="Report bug"
               onClick={(event) => openDialog(event, 'create')}>
-              <Plus size={19} aria-hidden="true" /> Report bug
+              <Plus size={19} aria-hidden="true" /> <span>New bug</span>
             </button>
           </header>
           {warning && <p role="alert" className="warning">{warning}</p>}
@@ -200,7 +201,7 @@ export default function App() {
             )}
             <p className="register-footer" role="status">Showing {visibleBugs.length} of {data.bugs.length} {data.bugs.length === 1 ? 'bug' : 'bugs'}</p>
           </section>
-          <p className="sr-only" role="status">{notice}</p>
+          {notice && <p className="toast" role="status"><CheckCircle2 size={18} aria-hidden="true" />{notice}</p>}
         </div>
       </main>
       {action && <BugDialog action={action} onClose={closeDialog}
